@@ -1,1 +1,1 @@
-Images folde for Blinkit User Guide
+Images folder for Blinkit User Guide
